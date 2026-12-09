@@ -1,0 +1,22 @@
+# Local credentials (never publish)
+config.h
+**/config.h
+.env
+.env.*
+!.env.example
+secrets.h
+**/secrets.h
+# Local build and Python files
+__pycache__/
+*.py[cod]
+.venv/
+.pio/
+build/
+*.bin
+*.elf
+*.map
+*.zip
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
